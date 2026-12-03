@@ -3,13 +3,31 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AW EagleCraft — Block Bloom</title>
+  <title>AW EagleCraft — Calm Offline Android Puzzle Games</title>
+  <meta name="description" content="Independent Android puzzle studio crafting calm, polished offline-ready games: Block Bloom (8x8 block puzzle) and Arrow Bloom (tap logic puzzle).">
+  <link rel="canonical" href="https://ajay-waghmare.github.io/">
+  <link rel="icon" type="image/png" href="/blockbloom/img/icon-512.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AW EagleCraft">
+  <meta property="og:title" content="AW EagleCraft — Calm Offline Android Puzzle Games">
+  <meta property="og:description" content="Play Block Bloom on Android: a relaxing 8x8 offline block puzzle with combo cascades, Daily Challenges, Adventure levels, and unlockable themes.">
+  <meta property="og:url" content="https://ajay-waghmare.github.io/">
+  <meta property="og:image" content="https://ajay-waghmare.github.io/blockbloom/img/og-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="628">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AW EagleCraft — Block Bloom">
+  <meta name="twitter:description" content="Calm, offline-ready Android puzzle games crafted by AW EagleCraft.">
+  <meta name="twitter:image" content="https://ajay-waghmare.github.io/blockbloom/img/og-card.jpg">
   <style>
     body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #0f172a; color: #f8fafc; margin: 0; padding: 40px 20px; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 80vh; text-align: center; }
-    .card { background: #1e293b; padding: 40px; border-radius: 20px; max-width: 500px; box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3); border: 1px solid #334155; }
+    .card { background: #1e293b; padding: 36px; border-radius: 20px; max-width: 520px; width: 100%; box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3); border: 1px solid #334155; }
     h1 { margin-top: 0; font-size: 28px; color: #38bdf8; }
     p { color: #94a3b8; font-size: 16px; line-height: 1.6; }
-    .btn { display: inline-block; background: #0ea5e9; color: white; padding: 12px 24px; border-radius: 12px; font-weight: 600; text-decoration: none; margin-top: 20px; transition: background 0.2s; }
+    .game { text-align: left; margin: 20px 0; padding: 18px; background: #0f172a; border-radius: 14px; border: 1px solid #334155; }
+    .game-head { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+    .game-icon { width: 42px; height: 42px; border-radius: 10px; }
+    .btn { display: inline-block; background: #0ea5e9; color: white; padding: 8px 16px; border-radius: 10px; font-size: 14px; font-weight: 600; text-decoration: none; margin-top: 4px; transition: background 0.2s; }
     .btn:hover { background: #0284c7; }
     .footer { margin-top: 30px; font-size: 14px; color: #64748b; }
     .footer a { color: #38bdf8; text-decoration: none; }
@@ -19,17 +37,23 @@
   <div class="card">
     <h1>AW EagleCraft</h1>
     <p>Independent Android puzzle studio crafting calm, polished offline-ready games.</p>
-    <div style="text-align:left; margin:20px 0; padding:16px; background:#0f172a; border-radius:14px; border:1px solid #334155;">
-      <strong style="color:#38bdf8;">Block Bloom: Block Puzzle Game</strong>
-      <p style="margin:6px 0 10px;">Relaxing 8x8 block puzzle with daily challenges, combo cascades, and unlockable themes.</p>
-      <a href="https://play.google.com/store/apps/details?id=com.aweagle.blockbloom" class="btn" style="margin-top:4px; padding:8px 16px; font-size:14px;">Google Play</a>
-      &nbsp;<a href="/blockbloom/" style="color:#38bdf8; font-size:13px;">Game Page</a>
+    <div class="game">
+      <div class="game-head">
+        <img class="game-icon" src="/blockbloom/img/icon-512.png" alt="Block Bloom app icon" width="42" height="42">
+        <div>
+          <strong style="color:#38bdf8; display:block;">Block Bloom: Block Puzzle Game</strong>
+          <span style="color:#94a3b8; font-size:12.5px;">Free · Offline-ready 8x8 puzzle</span>
+        </div>
+      </div>
+      <p style="margin:6px 0 12px; font-size:14.5px;">Relaxing 8x8 block puzzle with daily challenges, combo cascades, Adventure chapters, and unlockable themes.</p>
+      <a href="https://play.google.com/store/apps/details?id=com.aweagle.blockbloom&referrer=utm_source%3Dlanding%26utm_medium%3Dweb%26utm_campaign%3Dstudio_home" class="btn">Google Play</a>
+      &nbsp;<a href="/blockbloom/" style="color:#38bdf8; font-size:13px;">Game Page &amp; Trailer</a>
       &nbsp;<a href="https://ajay-waghmare.github.io/app-policy/privacy-policy.html" style="color:#94a3b8; font-size:13px;">Privacy Policy</a>
     </div>
-    <div style="text-align:left; margin:20px 0; padding:16px; background:#0f172a; border-radius:14px; border:1px solid #334155;">
+    <div class="game">
       <strong style="color:#38bdf8;">Arrow Bloom: Tap Logic Puzzle</strong>
-      <p style="margin:6px 0 10px;">Calm line-arrow escape puzzle across themed gardens with no timer and full offline play.</p>
-      <a href="https://play.google.com/store/apps/details?id=com.aweagle.arrowbloom" class="btn" style="margin-top:4px; padding:8px 16px; font-size:14px;">Google Play (Testing)</a>
+      <p style="margin:6px 0 10px; font-size:14.5px;">Calm line-arrow escape puzzle across themed gardens with no timer and full offline play.</p>
+      <a href="https://play.google.com/store/apps/details?id=com.aweagle.arrowbloom" class="btn">Google Play (Testing)</a>
       &nbsp;<a href="https://ajay-waghmare.github.io/app-policy/arrow-bloom-privacy.html" style="color:#94a3b8; font-size:13px;">Privacy Policy</a>
     </div>
     <div class="footer">

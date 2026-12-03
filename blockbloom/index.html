@@ -3,8 +3,55 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Block Bloom: a relaxing block puzzle for Android</title>
-  <meta name="description" content="Block Bloom is a calm 8x8 block puzzle for Android. Chain combos, play offline, and keep your daily streak. Free on Google Play.">
+  <title>Block Bloom — Calm 8x8 Offline Block Puzzle for Android</title>
+  <meta name="description" content="Play Block Bloom free on Android: drag-and-drop 8x8 block puzzle with combo cascades, Daily Challenges, Adventure levels, and unlockable board themes. Works offline.">
+  <link rel="canonical" href="https://ajay-waghmare.github.io/blockbloom/">
+  <link rel="icon" type="image/png" href="/blockbloom/img/icon-512.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AW EagleCraft">
+  <meta property="og:title" content="Block Bloom — Calm 8x8 Offline Block Puzzle">
+  <meta property="og:description" content="No timer, no Wi-Fi required. Place colorful blocks on an 8x8 grid, chain combos, build Daily Challenge streaks, and unlock custom board themes.">
+  <meta property="og:url" content="https://ajay-waghmare.github.io/blockbloom/">
+  <meta property="og:image" content="https://ajay-waghmare.github.io/blockbloom/img/og-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="628">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Block Bloom — Calm 8x8 Offline Block Puzzle">
+  <meta name="twitter:description" content="No timer, no Wi-Fi required. Free 8x8 block puzzle for Android with Daily Challenges, Adventure levels, and custom themes.">
+  <meta name="twitter:image" content="https://ajay-waghmare.github.io/blockbloom/img/og-card.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "Block Bloom",
+    "alternateName": "Block Bloom: Block Puzzle Game",
+    "applicationCategory": "GameApplication",
+    "applicationSubCategory": "Puzzle",
+    "operatingSystem": "Android",
+    "description": "Calm 8x8 offline block puzzle game for Android featuring Classic Easy/Medium/Hard modes, Daily Challenge streaks, Adventure chapters, and unlockable board themes.",
+    "url": "https://ajay-waghmare.github.io/blockbloom/",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.aweagle.blockbloom",
+    "installUrl": "https://play.google.com/store/apps/details?id=com.aweagle.blockbloom",
+    "image": "https://ajay-waghmare.github.io/blockbloom/img/og-card.jpg",
+    "screenshot": [
+      "https://ajay-waghmare.github.io/blockbloom/img/screen-home.webp",
+      "https://ajay-waghmare.github.io/blockbloom/img/screen-play.webp",
+      "https://ajay-waghmare.github.io/blockbloom/img/screen-daily.webp",
+      "https://ajay-waghmare.github.io/blockbloom/img/screen-adventure.webp",
+      "https://ajay-waghmare.github.io/blockbloom/img/screen-themes.webp"
+    ],
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "AW EagleCraft",
+      "url": "https://ajay-waghmare.github.io/"
+    }
+  }
+  </script>
   <style>
     :root {
       --bg: #0b071b;
@@ -24,26 +71,34 @@
       color: var(--text);
       line-height: 1.6;
     }
-    .wrap { max-width: 760px; margin: 0 auto; padding: 32px 20px 48px; }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 28px 18px 48px; }
     .hero {
-      background: linear-gradient(180deg, rgba(42, 22, 84, 0.85), rgba(20, 11, 44, 0.95));
+      background: linear-gradient(180deg, rgba(42, 22, 84, 0.88), rgba(20, 11, 44, 0.96));
       border: 1px solid rgba(139, 92, 246, 0.45);
       border-radius: 24px;
-      padding: 36px 24px;
+      padding: 34px 24px;
       text-align: center;
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
     }
+    .app-icon {
+      width: 68px;
+      height: 68px;
+      border-radius: 16px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.4);
+      margin-bottom: 12px;
+    }
     .tag {
-      display: inline-block;
+      display: block;
       font-size: 12px;
       font-weight: 700;
       letter-spacing: 1.6px;
       text-transform: uppercase;
       color: var(--teal);
-      margin-bottom: 10px;
+      margin-bottom: 8px;
     }
-    h1 { margin: 0 0 10px; font-size: 36px; letter-spacing: 0.5px; }
-    .sub { color: var(--muted); font-size: 17px; max-width: 520px; margin: 0 auto 24px; }
+    h1 { margin: 0 0 10px; font-size: 36px; letter-spacing: 0.4px; }
+    .sub { color: var(--muted); font-size: 17px; max-width: 540px; margin: 0 auto 22px; }
+    .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
     .cta {
       display: inline-block;
       background: linear-gradient(180deg, var(--teal), #0f9b8e);
@@ -56,12 +111,67 @@
       box-shadow: 0 8px 24px rgba(45, 226, 206, 0.25);
     }
     .cta:hover { filter: brightness(1.06); }
-    .disclosure { font-size: 13px; color: #94a3b8; margin-top: 12px; }
+    .cta-alt {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text);
+      border: 1px solid var(--border);
+      font-weight: 700;
+      font-size: 15px;
+      padding: 13px 22px;
+      border-radius: 16px;
+      text-decoration: none;
+    }
+    .cta-alt:hover { background: rgba(255, 255, 255, 0.12); }
+    .disclosure { font-size: 13px; color: #94a3b8; margin-top: 14px; }
+    .video-wrap {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      background: #090614;
+      margin-top: 12px;
+    }
+    .video-wrap iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .gallery {
+      display: flex;
+      gap: 12px;
+      overflow-x: auto;
+      padding: 6px 2px 10px;
+      scroll-snap-type: x mandatory;
+    }
+    .shot {
+      flex: 0 0 185px;
+      scroll-snap-align: start;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      background: #0d0820;
+      overflow: hidden;
+    }
+    .shot img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .shot-cap {
+      padding: 8px 10px;
+      font-size: 12px;
+      color: var(--muted);
+      text-align: center;
+    }
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
       gap: 14px;
-      margin: 24px 0;
+      margin: 22px 0;
     }
     .card {
       background: var(--surface);
@@ -77,7 +187,7 @@
       border: 1px solid var(--border);
       border-radius: 18px;
       padding: 22px;
-      margin-bottom: 14px;
+      margin-top: 16px;
     }
     footer {
       text-align: center;
@@ -93,36 +203,78 @@
 <body>
   <main class="wrap">
     <section class="hero">
-      <div class="tag">Android · 8x8 Puzzle</div>
+      <img class="app-icon" src="/blockbloom/img/icon-512.png" alt="Block Bloom icon" width="68" height="68">
+      <span class="tag">Android · Free · Works Offline</span>
       <h1>Block Bloom</h1>
-      <p class="sub">A calm block puzzle you can play anywhere, even without Wi-Fi. No timer, no rush — just you and the board.</p>
-      <a class="cta" href="https://play.google.com/store/apps/details?id=com.aweagle.blockbloom&referrer=utm_source%3Dlanding%26utm_medium%3Dweb%26utm_campaign%3Dsite_nov26">Get it on Google Play</a>
+      <p class="sub">A calm 8x8 block puzzle you can play anywhere, even without Wi-Fi. No timer, no rush — just smart placements and satisfying combo clears.</p>
+      <div class="actions">
+        <a class="cta" href="https://play.google.com/store/apps/details?id=com.aweagle.blockbloom&referrer=utm_source%3Dlanding%26utm_medium%3Dweb%26utm_campaign%3Dsite_nov26">Get it on Google Play</a>
+        <a class="cta-alt" href="#preview">Watch Preview</a>
+      </div>
       <p class="disclosure">Free to play. Contains ads. Optional one-time purchase to remove ads.</p>
+    </section>
+
+    <section class="section" id="preview">
+      <h2>14-Second Official Gameplay Preview</h2>
+      <p>See Classic 8x8 placements, chain clears, Daily Challenges, and custom themes in action.</p>
+      <div class="video-wrap">
+        <iframe src="https://www.youtube-nocookie.com/embed/ZBfd66vnZbQ?rel=0" title="Block Bloom Official Gameplay Preview" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Inside the Game</h2>
+      <div class="gallery">
+        <figure class="shot">
+          <img src="/blockbloom/img/screen-home.webp" alt="Block Bloom Home screen with Easy, Medium, and Hard modes" loading="lazy" width="540" height="1200">
+          <figcaption class="shot-cap">Classic 8x8 &amp; Modes</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="/blockbloom/img/screen-play.webp" alt="Block Bloom 8x8 board gameplay with Undo, Hammer, and Shuffle boosters" loading="lazy" width="540" height="1200">
+          <figcaption class="shot-cap">8x8 Board &amp; Boosters</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="/blockbloom/img/screen-daily.webp" alt="Daily Challenge calendar and monthly streak rewards" loading="lazy" width="540" height="1200">
+          <figcaption class="shot-cap">Daily Streak Calendar</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="/blockbloom/img/screen-adventure.webp" alt="Adventure mode Petal Meadow progression map" loading="lazy" width="540" height="1200">
+          <figcaption class="shot-cap">Adventure Chapters</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="/blockbloom/img/screen-themes.webp" alt="Five unlockable themes including Aurora Glass, Royal Bloom, Neon Pulse, Petal Pop, and Midnight Zen" loading="lazy" width="540" height="1200">
+          <figcaption class="shot-cap">5 Board Themes</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="/blockbloom/img/screen-chest.webp" alt="Lucky Bloom Chest free daily coin, gem, and hammer rewards" loading="lazy" width="540" height="1200">
+          <figcaption class="shot-cap">Lucky Bloom Chest</figcaption>
+        </figure>
+      </div>
     </section>
 
     <div class="grid">
       <div class="card">
         <h3>Drag. Clear. Bloom.</h3>
-        <p>Place colorful blocks onto an 8x8 board. Fill rows or columns to clear lines and chain combos back to back.</p>
+        <p>Place blocks onto an 8x8 grid with zero countdowns. Fill rows or columns to trigger line clears and chain multi-line combos.</p>
       </div>
       <div class="card">
         <h3>Daily Challenges</h3>
-        <p>A fresh Daily Challenge goal every day. Build a 7-day streak to earn a streak shield and bonus rewards.</p>
+        <p>Complete a fresh Daily Challenge goal every day, build a streak on the monthly calendar, and unlock bonus chests.</p>
       </div>
       <div class="card">
         <h3>Play Your Way</h3>
-        <p>Endless Classic mode (Easy, Medium, Hard 1.5x), 25 Adventure levels, and unlockable board themes.</p>
+        <p>Choose Easy, Medium, or Hard 1.5x in Classic, progress through Adventure chapters, or switch between 5 unlockable board themes.</p>
       </div>
     </div>
 
     <section class="section">
       <h2>No Wi-Fi? No problem.</h2>
-      <p>Block Bloom plays smoothly offline on a plane, on the train, or anywhere signal is weak. (Ads and in-app purchases require an internet connection.)</p>
+      <p>Block Bloom plays smoothly offline on flights, commutes, or weak connections — plus includes colour-blind patterns and reduce-motion accessibility toggles. (Ads and optional in-app purchases require an internet connection.)</p>
     </section>
 
     <section class="section">
       <h2>Free, and clear about how</h2>
-      <p>Block Bloom is free with banner/interstitial ads and optional rewarded ads for bonuses. Prefer a quieter game? Remove Ads is an optional one-time purchase. Made by one solo developer — feedback is always welcome at <a href="mailto:ajaywaghmare00a@gmail.com" style="color:#2de2ce;">ajaywaghmare00a@gmail.com</a>.</p>
+      <p>Block Bloom is free with banner and interstitial ads plus optional rewarded ads for Lucky Chests and revives. Prefer an ad-free experience? Remove Ads is an optional one-time purchase. Built by one solo indie developer — feedback is always welcome at <a href="mailto:ajaywaghmare00a@gmail.com" style="color:#2de2ce;">ajaywaghmare00a@gmail.com</a>.</p>
     </section>
 
     <footer>
